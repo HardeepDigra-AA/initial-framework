@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo BDD Automation Suite" parallel="none">
+    <listeners>
+        <listener class-name="com.saucedemo.listeners.TestNGListener"/>
+    </listeners>
+    <test name="BDD Scenario Executions" thread-count="4">
+        <classes>
+            <class name="com.saucedemo.runners.TestRunner"/>
+            <!-- Comment out ApiTest if you do not want REST API tests to execute during UI suite run -->
+            <!-- <class name="com.saucedemo.tests.ApiTest"/> -->
+        </classes>
+    </test>
+</suite>
